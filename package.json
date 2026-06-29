@@ -40,7 +40,8 @@
   },
   "scripts": {
     "start": "node main",
-    "test": "supervisor main"
+    "test": "jest --verbose",
+    "test:coverage": "jest --coverage --verbose"
   },
   "repository": {
     "type": "git",
@@ -54,5 +55,9 @@
   "bugs": {
     "url": "https://github.com/LXOFIK"
   },
-  "homepage": "https://github.com/LXOFIK"
+  "homepage": "https://github.com/LXOFIK",
+  "devDependencies": {
+    "fs-extra": "^11.3.5",
+    "jest": "^30.4.2"
+  }
 }
