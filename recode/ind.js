@@ -1,3 +1,5 @@
+const { STORE_DISCLAIMER } = require('../lib/shared')
+
 exports.paymentstore = (owner) => {
 return `*PAYMENT STORE*
 Dana : 0881-7864-684
@@ -34,11 +36,7 @@ return `*DROP DATA DIAMOND FF*
 *Member Mingguan Rp 28.800*
 *Member Bulanan Rp 138.000*
 
-Note : 
-• Harga sewaktu waktu berubah
-• Pastikan ID Sudah benar
-• Pemesanan lebih tinggal x kan saja
-• Kesalahan Pengirim data tidak ada reff
+${STORE_DISCLAIMER}
 `
 }
 
@@ -56,20 +54,12 @@ return `*DROP DATA DIAMOND HAGO*
 *900 💎 Rp 291.000*
 *1650 💎 Rp 531.000*
 
-Note : 
-• Harga sewaktu waktu berubah
-• Pastikan ID Sudah benar
-• Pemesanan lebih tinggal x kan saja
-• Kesalahan Pengirim data tidak ada reff
+${STORE_DISCLAIMER}
 `
 }
 
 exports.chipstore = () => {
-return `Note : 
-• Harga sewaktu waktu berubah
-• Pastikan ID & Server Sudah benar
-• Pemesanan lebih tinggal x kan saja
-• Kesalahan Pengirim data tidak ada reff
+return `${STORE_DISCLAIMER.replace('Pastikan ID', 'Pastikan ID & Server')}
 
 *DROP DATA CHIP*
 • VIA ID + NICK
@@ -93,11 +83,7 @@ return `Note :
 *12B Koin Emas-D Rp 1.506.000*
 *14B Koin Emas-D Rp 1.757.000*
 
-Note : 
-• Harga sewaktu waktu berubah
-• Pastikan ID Sudah benar
-• Pemesanan lebih tinggal x kan saja
-• Kesalahan Pengirim data tidak ada reff
+${STORE_DISCLAIMER}
 `
 }
 
@@ -146,11 +132,7 @@ return `*DROP DATA GARENA SHELL*
 *165 SHELL 💰	Rp 50.000*
 *330 SHELL 💰	Rp 100.000*
 
-Note : 
-• Harga sewaktu waktu berubah
-• Pastikan ID Sudah benar
-• Pemesanan lebih tinggal x kan saja
-• Kesalahan Pengirim data tidak ada reff
+${STORE_DISCLAIMER}
 `
 }
 
@@ -168,11 +150,7 @@ return `*DROP DATA POINT BLANK*
 *24000 PB CASH 💸	Rp 200.000*
 *36000 PB CASH 💸	Rp 280.000*
 *60000 PB CASH 💸	Rp 480.000*
-Note : 
-• Harga sewaktu waktu berubah
-• Pastikan ID Sudah benar
-• Pemesanan lebih tinggal x kan saja
-• Kesalahan Pengirim data tidak ada reff
+${STORE_DISCLAIMER}
 `
 }
 
@@ -192,11 +170,7 @@ return `*DROP DATA CALL OF DUTY*
 *1901 CP 💸 Rp 250.000*
 *3300 CP 💸 Rp 395.000*
 
-Note : 
-• Harga sewaktu waktu berubah
-• Pastikan ID Sudah benar
-• Pemesanan lebih tinggal x kan saja
-• Kesalahan Pengirim data tidak ada reff
+${STORE_DISCLAIMER}
 `
 }
 
@@ -226,11 +200,7 @@ return `*DROP DATA UC PUBG*
 *4400 💸 Rp 732.180*
 *4663 💸 Rp 776.000*
 
-Note : 
-• Harga sewaktu waktu berubah
-• Pastikan ID Sudah benar
-• Pemesanan lebih tinggal x kan saja
-• Kesalahan Pengirim data tidak ada reff
+${STORE_DISCLAIMER}
 `
 }
 exports.donasi = () => { 
